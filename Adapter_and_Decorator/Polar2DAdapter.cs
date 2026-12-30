@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace Adapter
+namespace AdapterAndDecorator
 {
     public class Polar2DAdapter : IPolar2D, IVector
     {
