@@ -32,6 +32,16 @@ namespace AdapterAndDecorator
             Vector3DDecorator d2 = new Vector3DDecorator(v1, 5);   // (3, 4, 5)
             Console.WriteLine("Cross = " + string.Join("; ", d2.cross(v2).getComponents()));   // -10; 5; 2
 
+            // 3D Vector using Inheritance
+            Console.WriteLine("--- Vector3DInheritance ---");
+            Vector3DInheritance inh = new Vector3DInheritance(3, 4, 12);
+
+            Console.WriteLine("Components = " + string.Join("; ", inh.getComponents()));
+            Console.WriteLine("Abs = " + inh.abs());
+            Console.WriteLine("Dot = " + inh.cdot(v2));
+            Console.WriteLine("Cross = " + string.Join("; ", inh.cross(v2).getComponents()));
+            Console.WriteLine("Source = " + string.Join("; ", inh.getSrcV().getComponents()));
+
             Console.WriteLine("Naciśnij dowolny klawisz, aby zakończyć...");
             Console.ReadKey();
         }

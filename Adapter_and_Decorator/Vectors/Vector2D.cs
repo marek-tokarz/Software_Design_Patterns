@@ -14,16 +14,16 @@ namespace AdapterAndDecorator.Vectors
             this.x = x;
             this.y = y;
         }
-        public double abs()
+        public virtual double abs()
         {
             return Math.Sqrt(x * x + y * y);
         }
-        public double cdot(IVector v)
+        public virtual double cdot(IVector v)
         {
             double[] components = v.getComponents();
             return x * components[0] + y * components[1];
         }
-        public double[] getComponents()
+        public virtual double[] getComponents()
         {
             return new double[] { x, y };
         }
