@@ -1,5 +1,6 @@
 ﻿using System;
 using AdapterAndDecorator.Adapters;
+using AdapterAndDecorator.Decorators;
 using AdapterAndDecorator.Interfaces;
 using AdapterAndDecorator.Vectors;
 
@@ -20,6 +21,16 @@ namespace AdapterAndDecorator
             IPolar2D polar = new Polar2DAdapter(v1);
             Console.WriteLine("Abs = " + polar.abs());
             Console.WriteLine("Angle [rad] = " + polar.getAngle());
+
+            // A Decorator for an already existing vector v1
+            Vector3DDecorator d = new Vector3DDecorator(v1, 0);   // v1 = (3, 4)
+            Vector3DDecorator result = d.cross(v2);               // v2 = (1, 2)
+
+            Console.WriteLine("Cross = " + string.Join("; ", result.getComponents()));   // 0; 0; 2
+
+            // Another Decorator for an already existing vector v1
+            Vector3DDecorator d2 = new Vector3DDecorator(v1, 5);   // (3, 4, 5)
+            Console.WriteLine("Cross = " + string.Join("; ", d2.cross(v2).getComponents()));   // -10; 5; 2
 
             Console.WriteLine("Naciśnij dowolny klawisz, aby zakończyć...");
             Console.ReadKey();
