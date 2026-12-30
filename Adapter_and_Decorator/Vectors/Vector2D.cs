@@ -1,8 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using AdapterAndDecorator.Interfaces;
 
-namespace AdapterAndDecorator
+namespace AdapterAndDecorator.Vectors
 {
     public class Vector2D : IVector
     {

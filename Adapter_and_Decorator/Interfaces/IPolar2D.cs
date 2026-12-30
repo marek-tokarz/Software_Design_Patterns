@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace AdapterAndDecorator
+namespace AdapterAndDecorator.Interfaces
 {
     public interface IPolar2D
     {

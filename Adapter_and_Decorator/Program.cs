@@ -1,4 +1,7 @@
 ﻿using System;
+using AdapterAndDecorator.Adapters;
+using AdapterAndDecorator.Interfaces;
+using AdapterAndDecorator.Vectors;
 
 namespace AdapterAndDecorator
 {

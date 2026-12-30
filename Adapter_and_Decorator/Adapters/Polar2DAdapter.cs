@@ -1,6 +1,8 @@
 ﻿using System;
+using AdapterAndDecorator.Interfaces;
+using AdapterAndDecorator.Vectors;
 
-namespace AdapterAndDecorator
+namespace AdapterAndDecorator.Adapters
 {
     public class Polar2DAdapter : IPolar2D, IVector
     {

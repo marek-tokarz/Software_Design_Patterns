@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace AdapterAndDecorator
+namespace AdapterAndDecorator.Vectors
 {
     public class Polar2DInheritance : Vector2D
     {
